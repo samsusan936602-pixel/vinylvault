@@ -1,0 +1,3103 @@
+[
+  {
+    "id": "VV-001",
+    "sku": "VV-ST-001",
+    "name": "Premium Walnut Record Crate",
+    "category": "storage",
+    "subcategory": "storage-boxes",
+    "price": 89.99,
+    "comparePrice": 129.99,
+    "description": "The Premium Walnut Record Crate crafted from premium materials to keep your vinyl collection organized and protected.",
+    "longDescription": "Crafted from Solid Walnut Wood, this Premium Walnut Record Crate offers 80-100 records in a 15\" x 13\" x 11\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Solid Walnut Wood",
+      "capacity": "80-100 records",
+      "dimensions": "15\" x 13\" x 11\"",
+      "weight": "9 lbs"
+    },
+    "variants": [
+      {
+        "name": "Wood Finish",
+        "options": [
+          "Walnut",
+          "Oak",
+          "Black"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-001-1.webp",
+      "/images/products/VV-001-2.webp",
+      "/images/products/VV-001-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-001",
+    "rating": 4.6,
+    "reviewCount": 102,
+    "badge": "best",
+    "inStock": true
+  },
+  {
+    "id": "VV-002",
+    "sku": "VV-ST-002",
+    "name": "Handcrafted Vinyl Storage Box",
+    "category": "storage",
+    "subcategory": "storage-boxes",
+    "price": 119.99,
+    "comparePrice": 159.99,
+    "description": "The Handcrafted Vinyl Storage Box crafted from premium materials to keep your vinyl collection organized and protected.",
+    "longDescription": "Crafted from Birch Plywood + Walnut Veneer, this Handcrafted Vinyl Storage Box offers 100 records in a 14\" x 14\" x 14\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Birch Plywood + Walnut Veneer",
+      "capacity": "100 records",
+      "dimensions": "14\" x 14\" x 14\"",
+      "weight": "12 lbs"
+    },
+    "variants": [
+      {
+        "name": "Color",
+        "options": [
+          "Natural",
+          "Dark Walnut",
+          "Espresso"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-002-1.webp",
+      "/images/products/VV-002-2.webp",
+      "/images/products/VV-002-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-002",
+    "rating": 4.8,
+    "reviewCount": 323,
+    "badge": "sale",
+    "inStock": true
+  },
+  {
+    "id": "VV-003",
+    "sku": "VV-ST-003",
+    "name": "Modular Record Organizer",
+    "category": "storage",
+    "subcategory": "storage-boxes",
+    "price": 149.99,
+    "comparePrice": null,
+    "description": "The Modular Record Organizer crafted from premium materials to keep your vinyl collection organized and protected.",
+    "longDescription": "Crafted from MDF + Wood Veneer, this Modular Record Organizer offers 120 records in a 16\" x 15\" x 13\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "MDF + Wood Veneer",
+      "capacity": "120 records",
+      "dimensions": "16\" x 15\" x 13\"",
+      "weight": "15 lbs"
+    },
+    "variants": [
+      {
+        "name": "Size",
+        "options": [
+          "50 LP",
+          "100 LP",
+          "150 LP"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-003-1.webp",
+      "/images/products/VV-003-2.webp",
+      "/images/products/VV-003-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-003",
+    "rating": 4.9,
+    "reviewCount": 337,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-004",
+    "sku": "VV-ST-004",
+    "name": "Stackable Vinyl Storage Cube",
+    "category": "storage",
+    "subcategory": "storage-boxes",
+    "price": 69.99,
+    "comparePrice": 89.99,
+    "description": "The Stackable Vinyl Storage Cube crafted from premium materials to keep your vinyl collection organized and protected.",
+    "longDescription": "Crafted from MDF + Matte Finish, this Stackable Vinyl Storage Cube offers 60 records in a 13\" x 13\" x 13\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "MDF + Matte Finish",
+      "capacity": "60 records",
+      "dimensions": "13\" x 13\" x 13\"",
+      "weight": "7 lbs"
+    },
+    "variants": [
+      {
+        "name": "Color",
+        "options": [
+          "Black",
+          "Walnut",
+          "White"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-004-1.webp",
+      "/images/products/VV-004-2.webp",
+      "/images/products/VV-004-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-004",
+    "rating": 5.0,
+    "reviewCount": 367,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-005",
+    "sku": "VV-ST-005",
+    "name": "Retro Record Carrier Case",
+    "category": "storage",
+    "subcategory": "storage-boxes",
+    "price": 59.99,
+    "comparePrice": 79.99,
+    "description": "The Retro Record Carrier Case crafted from premium materials to keep your vinyl collection organized and protected.",
+    "longDescription": "Crafted from Wood + Faux Leather Wrap, this Retro Record Carrier Case offers 30 records in a 14\" x 8\" x 11\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Wood + Faux Leather Wrap",
+      "capacity": "30 records",
+      "dimensions": "14\" x 8\" x 11\"",
+      "weight": "5 lbs"
+    },
+    "variants": [
+      {
+        "name": "Color",
+        "options": [
+          "Cognac",
+          "Black",
+          "Tan"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-005-1.webp",
+      "/images/products/VV-005-2.webp",
+      "/images/products/VV-005-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-005",
+    "rating": 4.7,
+    "reviewCount": 460,
+    "badge": "new",
+    "inStock": true
+  },
+  {
+    "id": "VV-006",
+    "sku": "VV-ST-006",
+    "name": "Deluxe Vinyl Record Cabinet",
+    "category": "storage",
+    "subcategory": "shelves",
+    "price": 279.99,
+    "comparePrice": 349.99,
+    "description": "The Deluxe Vinyl Record Cabinet crafted from premium materials to keep your vinyl collection organized and protected.",
+    "longDescription": "Crafted from Solid Pine + Metal Hardware, this Deluxe Vinyl Record Cabinet offers 200 records in a 36\" x 16\" x 30\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Solid Pine + Metal Hardware",
+      "capacity": "200 records",
+      "dimensions": "36\" x 16\" x 30\"",
+      "weight": "45 lbs"
+    },
+    "variants": [
+      {
+        "name": "Finish",
+        "options": [
+          "Natural Pine",
+          "Dark Walnut",
+          "Charcoal"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-006-1.webp",
+      "/images/products/VV-006-2.webp",
+      "/images/products/VV-006-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-006",
+    "rating": 4.6,
+    "reviewCount": 128,
+    "badge": "best",
+    "inStock": true
+  },
+  {
+    "id": "VV-007",
+    "sku": "VV-ST-007",
+    "name": "Wall-Mounted Record Shelf",
+    "category": "storage",
+    "subcategory": "shelves",
+    "price": 129.99,
+    "comparePrice": 169.99,
+    "description": "The Wall-Mounted Record Shelf crafted from premium materials to keep your vinyl collection organized and protected.",
+    "longDescription": "Crafted from Solid Oak, this Wall-Mounted Record Shelf offers 80 records in a 36\" x 6\" x 14\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Solid Oak",
+      "capacity": "80 records",
+      "dimensions": "36\" x 6\" x 14\"",
+      "weight": "18 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-007-1.webp",
+      "/images/products/VV-007-2.webp",
+      "/images/products/VV-007-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-007",
+    "rating": 4.9,
+    "reviewCount": 131,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-008",
+    "sku": "VV-ST-008",
+    "name": "Industrial Pipe Record Shelf",
+    "category": "storage",
+    "subcategory": "shelves",
+    "price": 189.99,
+    "comparePrice": 229.99,
+    "description": "The Industrial Pipe Record Shelf crafted from premium materials to keep your vinyl collection organized and protected.",
+    "longDescription": "Crafted from Steel Pipe + Pine Wood, this Industrial Pipe Record Shelf offers 100 records in a 40\" x 8\" x 15\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Steel Pipe + Pine Wood",
+      "capacity": "100 records",
+      "dimensions": "40\" x 8\" x 15\"",
+      "weight": "22 lbs"
+    },
+    "variants": [
+      {
+        "name": "Pipe Finish",
+        "options": [
+          "Black",
+          "Galvanized",
+          "Antique Brass"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-008-1.webp",
+      "/images/products/VV-008-2.webp",
+      "/images/products/VV-008-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-008",
+    "rating": 4.6,
+    "reviewCount": 80,
+    "badge": "new",
+    "inStock": false
+  },
+  {
+    "id": "VV-009",
+    "sku": "VV-ST-009",
+    "name": "Modular Grid Storage Wall",
+    "category": "storage",
+    "subcategory": "shelves",
+    "price": 249.99,
+    "comparePrice": 299.99,
+    "description": "The Modular Grid Storage Wall crafted from premium materials to keep your vinyl collection organized and protected.",
+    "longDescription": "Crafted from Powder-Coated Steel, this Modular Grid Storage Wall offers 150 records in a 48\" x 12\" x 36\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Powder-Coated Steel",
+      "capacity": "150 records",
+      "dimensions": "48\" x 12\" x 36\"",
+      "weight": "30 lbs"
+    },
+    "variants": [
+      {
+        "name": "Configuration",
+        "options": [
+          "2-Tier",
+          "3-Tier",
+          "4-Tier"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-009-1.webp",
+      "/images/products/VV-009-2.webp",
+      "/images/products/VV-009-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-009",
+    "rating": 4.9,
+    "reviewCount": 275,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-010",
+    "sku": "VV-ST-010",
+    "name": "Floating Vinyl Display Ledge",
+    "category": "storage",
+    "subcategory": "shelves",
+    "price": 79.99,
+    "comparePrice": 99.99,
+    "description": "The Floating Vinyl Display Ledge crafted from premium materials to keep your vinyl collection organized and protected.",
+    "longDescription": "Crafted from Walnut Wood, this Floating Vinyl Display Ledge offers 40 records in a 24\" x 5\" x 12\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Walnut Wood",
+      "capacity": "40 records",
+      "dimensions": "24\" x 5\" x 12\"",
+      "weight": "8 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-010-1.webp",
+      "/images/products/VV-010-2.webp",
+      "/images/products/VV-010-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-010",
+    "rating": 4.7,
+    "reviewCount": 383,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-011",
+    "sku": "VV-ST-011",
+    "name": "A-Z Alphabetical Record Dividers",
+    "category": "storage",
+    "subcategory": "dividers",
+    "price": 24.99,
+    "comparePrice": 34.99,
+    "description": "The A-Z Alphabetical Record Dividers crafted from premium materials to keep your vinyl collection organized and protected.",
+    "longDescription": "Crafted from Acrylic, this A-Z Alphabetical Record Dividers offers 26 dividers in a 12.5\" x 12.5\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Acrylic",
+      "capacity": "26 dividers",
+      "dimensions": "12.5\" x 12.5\"",
+      "weight": "2 lbs"
+    },
+    "variants": [
+      {
+        "name": "Style",
+        "options": [
+          "Clear",
+          "Gold Lettering",
+          "Black Text"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-011-1.webp",
+      "/images/products/VV-011-2.webp",
+      "/images/products/VV-011-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-011",
+    "rating": 4.9,
+    "reviewCount": 162,
+    "badge": "best",
+    "inStock": true
+  },
+  {
+    "id": "VV-012",
+    "sku": "VV-ST-012",
+    "name": "Genre Record Dividers Set",
+    "category": "storage",
+    "subcategory": "dividers",
+    "price": 29.99,
+    "comparePrice": 39.99,
+    "description": "The Genre Record Dividers Set crafted from premium materials to keep your vinyl collection organized and protected.",
+    "longDescription": "Crafted from Wood + Laser Engraving, this Genre Record Dividers Set offers 20 dividers in a 12.5\" x 12.5\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Wood + Laser Engraving",
+      "capacity": "20 dividers",
+      "dimensions": "12.5\" x 12.5\"",
+      "weight": "3 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-012-1.webp",
+      "/images/products/VV-012-2.webp",
+      "/images/products/VV-012-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-012",
+    "rating": 4.9,
+    "reviewCount": 315,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-013",
+    "sku": "VV-ST-013",
+    "name": "Premium Metal Record Dividers",
+    "category": "storage",
+    "subcategory": "dividers",
+    "price": 39.99,
+    "comparePrice": 49.99,
+    "description": "The Premium Metal Record Dividers crafted from premium materials to keep your vinyl collection organized and protected.",
+    "longDescription": "Crafted from Brushed Aluminum, this Premium Metal Record Dividers offers 36 dividers in a 13\" x 13\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Brushed Aluminum",
+      "capacity": "36 dividers",
+      "dimensions": "13\" x 13\"",
+      "weight": "4 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-013-1.webp",
+      "/images/products/VV-013-2.webp",
+      "/images/products/VV-013-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-013",
+    "rating": 4.8,
+    "reviewCount": 194,
+    "badge": "new",
+    "inStock": true
+  },
+  {
+    "id": "VV-014",
+    "sku": "VV-ST-014",
+    "name": "Collection Label Tabs",
+    "category": "storage",
+    "subcategory": "dividers",
+    "price": 14.99,
+    "comparePrice": 19.99,
+    "description": "The Collection Label Tabs crafted from premium materials to keep your vinyl collection organized and protected.",
+    "longDescription": "Crafted from Cardstock + Plastic, this Collection Label Tabs offers 50 tabs in a 4\" x 2\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Cardstock + Plastic",
+      "capacity": "50 tabs",
+      "dimensions": "4\" x 2\"",
+      "weight": "0.5 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-014-1.webp",
+      "/images/products/VV-014-2.webp",
+      "/images/products/VV-014-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-014",
+    "rating": 4.8,
+    "reviewCount": 408,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-015",
+    "sku": "VV-ST-015",
+    "name": "Flip-Through Record Stand Divider",
+    "category": "storage",
+    "subcategory": "dividers",
+    "price": 34.99,
+    "comparePrice": 44.99,
+    "description": "The Flip-Through Record Stand Divider crafted from premium materials to keep your vinyl collection organized and protected.",
+    "longDescription": "Crafted from Wood + Metal, this Flip-Through Record Stand Divider offers 10 dividers in a 14\" x 14\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Wood + Metal",
+      "capacity": "10 dividers",
+      "dimensions": "14\" x 14\"",
+      "weight": "3 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-015-1.webp",
+      "/images/products/VV-015-2.webp",
+      "/images/products/VV-015-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-015",
+    "rating": 4.6,
+    "reviewCount": 265,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-016",
+    "sku": "VV-ST-016",
+    "name": "Double-Wide Record Storage Trunk",
+    "category": "storage",
+    "subcategory": "storage-boxes",
+    "price": 199.99,
+    "comparePrice": 259.99,
+    "description": "The Double-Wide Record Storage Trunk crafted from premium materials to keep your vinyl collection organized and protected.",
+    "longDescription": "Crafted from Solid Wood + Metal Corners, this Double-Wide Record Storage Trunk offers 150 records in a 28\" x 15\" x 14\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Solid Wood + Metal Corners",
+      "capacity": "150 records",
+      "dimensions": "28\" x 15\" x 14\"",
+      "weight": "28 lbs"
+    },
+    "variants": [
+      {
+        "name": "Finish",
+        "options": [
+          "Walnut",
+          "Oak",
+          "Black"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-016-1.webp",
+      "/images/products/VV-016-2.webp",
+      "/images/products/VV-016-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-016",
+    "rating": 4.9,
+    "reviewCount": 291,
+    "badge": "sale",
+    "inStock": true
+  },
+  {
+    "id": "VV-017",
+    "sku": "VV-ST-017",
+    "name": "Compact Desktop Record Holder",
+    "category": "storage",
+    "subcategory": "storage-boxes",
+    "price": 44.99,
+    "comparePrice": 59.99,
+    "description": "The Compact Desktop Record Holder crafted from premium materials to keep your vinyl collection organized and protected.",
+    "longDescription": "Crafted from Bamboo, this Compact Desktop Record Holder offers 25 records in a 10\" x 7\" x 9\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Bamboo",
+      "capacity": "25 records",
+      "dimensions": "10\" x 7\" x 9\"",
+      "weight": "3 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-017-1.webp",
+      "/images/products/VV-017-2.webp",
+      "/images/products/VV-017-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-017",
+    "rating": 4.8,
+    "reviewCount": 439,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-018",
+    "sku": "VV-ST-018",
+    "name": "Chest-Style Vinyl Archive Box",
+    "category": "storage",
+    "subcategory": "storage-boxes",
+    "price": 99.99,
+    "comparePrice": 129.99,
+    "description": "The Chest-Style Vinyl Archive Box crafted from premium materials to keep your vinyl collection organized and protected.",
+    "longDescription": "Crafted from Cedar Wood, this Chest-Style Vinyl Archive Box offers 70 records in a 16\" x 12\" x 10\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Cedar Wood",
+      "capacity": "70 records",
+      "dimensions": "16\" x 12\" x 10\"",
+      "weight": "10 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-018-1.webp",
+      "/images/products/VV-018-2.webp",
+      "/images/products/VV-018-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-018",
+    "rating": 4.7,
+    "reviewCount": 115,
+    "badge": null,
+    "inStock": false
+  },
+  {
+    "id": "VV-019",
+    "sku": "VV-ST-019",
+    "name": "Minimalist Steel Record Rack",
+    "category": "storage",
+    "subcategory": "shelves",
+    "price": 109.99,
+    "comparePrice": 139.99,
+    "description": "The Minimalist Steel Record Rack crafted from premium materials to keep your vinyl collection organized and protected.",
+    "longDescription": "Crafted from Powder-Coated Steel, this Minimalist Steel Record Rack offers 90 records in a 18\" x 14\" x 24\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Powder-Coated Steel",
+      "capacity": "90 records",
+      "dimensions": "18\" x 14\" x 24\"",
+      "weight": "14 lbs"
+    },
+    "variants": [
+      {
+        "name": "Color",
+        "options": [
+          "Matte Black",
+          "White",
+          "Gold"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-019-1.webp",
+      "/images/products/VV-019-2.webp",
+      "/images/products/VV-019-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-019",
+    "rating": 4.9,
+    "reviewCount": 347,
+    "badge": "new",
+    "inStock": true
+  },
+  {
+    "id": "VV-020",
+    "sku": "VV-ST-020",
+    "name": "Ladder-Style Record Display Shelf",
+    "category": "storage",
+    "subcategory": "shelves",
+    "price": 159.99,
+    "comparePrice": 199.99,
+    "description": "The Ladder-Style Record Display Shelf crafted from premium materials to keep your vinyl collection organized and protected.",
+    "longDescription": "Crafted from Oak + Brass Hardware, this Ladder-Style Record Display Shelf offers 60 records in a 24\" x 18\" x 60\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Oak + Brass Hardware",
+      "capacity": "60 records",
+      "dimensions": "24\" x 18\" x 60\"",
+      "weight": "20 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-020-1.webp",
+      "/images/products/VV-020-2.webp",
+      "/images/products/VV-020-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-020",
+    "rating": 4.7,
+    "reviewCount": 189,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-021",
+    "sku": "VV-CL-021",
+    "name": "Vinyl Cleaning Starter Kit",
+    "category": "cleaning",
+    "subcategory": "cleaning-kits",
+    "price": 49.99,
+    "comparePrice": 79.99,
+    "description": "The Vinyl Cleaning Starter Kit delivers professional-grade vinyl care to keep your records sounding pristine.",
+    "longDescription": "Crafted from Multi-component Kit, this Vinyl Cleaning Starter Kit offers Full cleaning system in a 12\" x 8\" x 4\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Multi-component Kit",
+      "capacity": "Full cleaning system",
+      "dimensions": "12\" x 8\" x 4\"",
+      "weight": "2 lbs"
+    },
+    "variants": [
+      {
+        "name": "Kit Size",
+        "options": [
+          "Standard",
+          "Deluxe",
+          "Pro"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-021-1.webp",
+      "/images/products/VV-021-2.webp",
+      "/images/products/VV-021-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-021",
+    "rating": 4.7,
+    "reviewCount": 61,
+    "badge": "best",
+    "inStock": true
+  },
+  {
+    "id": "VV-022",
+    "sku": "VV-CL-022",
+    "name": "Complete Record Care Kit Pro",
+    "category": "cleaning",
+    "subcategory": "cleaning-kits",
+    "price": 79.99,
+    "comparePrice": 99.99,
+    "description": "The Complete Record Care Kit Pro delivers professional-grade vinyl care to keep your records sounding pristine.",
+    "longDescription": "Crafted from Professional Grade, this Complete Record Care Kit Pro offers 200+ cleanings in a 14\" x 10\" x 5\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Professional Grade",
+      "capacity": "200+ cleanings",
+      "dimensions": "14\" x 10\" x 5\"",
+      "weight": "3 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-022-1.webp",
+      "/images/products/VV-022-2.webp",
+      "/images/products/VV-022-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-022",
+    "rating": 4.8,
+    "reviewCount": 407,
+    "badge": "sale",
+    "inStock": true
+  },
+  {
+    "id": "VV-023",
+    "sku": "VV-CL-023",
+    "name": "Carbon Fiber Anti-Static Record Brush",
+    "category": "cleaning",
+    "subcategory": "brushes",
+    "price": 19.99,
+    "comparePrice": 29.99,
+    "description": "The Carbon Fiber Anti-Static Record Brush delivers professional-grade vinyl care to keep your records sounding pristine.",
+    "longDescription": "Crafted from Carbon Fiber Bristles, this Carbon Fiber Anti-Static Record Brush offers Lifetime use in a 6\" x 1.5\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Carbon Fiber Bristles",
+      "capacity": "Lifetime use",
+      "dimensions": "6\" x 1.5\"",
+      "weight": "0.2 lbs"
+    },
+    "variants": [
+      {
+        "name": "Style",
+        "options": [
+          "Standard",
+          "Deluxe",
+          "Mini"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-023-1.webp",
+      "/images/products/VV-023-2.webp",
+      "/images/products/VV-023-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-023",
+    "rating": 4.8,
+    "reviewCount": 190,
+    "badge": "best",
+    "inStock": true
+  },
+  {
+    "id": "VV-024",
+    "sku": "VV-CL-024",
+    "name": "Velvet Record Cleaning Brush",
+    "category": "cleaning",
+    "subcategory": "brushes",
+    "price": 24.99,
+    "comparePrice": 34.99,
+    "description": "The Velvet Record Cleaning Brush delivers professional-grade vinyl care to keep your records sounding pristine.",
+    "longDescription": "Crafted from Velvet Pad + Aluminum Handle, this Velvet Record Cleaning Brush offers Lifetime use in a 7\" x 2\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Velvet Pad + Aluminum Handle",
+      "capacity": "Lifetime use",
+      "dimensions": "7\" x 2\"",
+      "weight": "0.3 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-024-1.webp",
+      "/images/products/VV-024-2.webp",
+      "/images/products/VV-024-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-024",
+    "rating": 4.7,
+    "reviewCount": 295,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-025",
+    "sku": "VV-CL-025",
+    "name": "Anti-Static Carbon Brush Pro",
+    "category": "cleaning",
+    "subcategory": "brushes",
+    "price": 34.99,
+    "comparePrice": 44.99,
+    "description": "The Anti-Static Carbon Brush Pro delivers professional-grade vinyl care to keep your records sounding pristine.",
+    "longDescription": "Crafted from Premium Carbon Fiber, this Anti-Static Carbon Brush Pro offers Lifetime use in a 8\" x 2\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Premium Carbon Fiber",
+      "capacity": "Lifetime use",
+      "dimensions": "8\" x 2\"",
+      "weight": "0.4 lbs"
+    },
+    "variants": [
+      {
+        "name": "Color",
+        "options": [
+          "Black",
+          "Silver"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-025-1.webp",
+      "/images/products/VV-025-2.webp",
+      "/images/products/VV-025-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-025",
+    "rating": 4.6,
+    "reviewCount": 412,
+    "badge": "new",
+    "inStock": true
+  },
+  {
+    "id": "VV-026",
+    "sku": "VV-CL-026",
+    "name": "Stylus Cleaning Brush",
+    "category": "cleaning",
+    "subcategory": "stylus-care",
+    "price": 12.99,
+    "comparePrice": 19.99,
+    "description": "The Stylus Cleaning Brush delivers professional-grade vinyl care to keep your records sounding pristine.",
+    "longDescription": "Crafted from Goat Hair Bristles, this Stylus Cleaning Brush offers Lifetime use in a 3\" x 0.5\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Goat Hair Bristles",
+      "capacity": "Lifetime use",
+      "dimensions": "3\" x 0.5\"",
+      "weight": "0.05 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-026-1.webp",
+      "/images/products/VV-026-2.webp",
+      "/images/products/VV-026-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-026",
+    "rating": 4.9,
+    "reviewCount": 334,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-027",
+    "sku": "VV-CL-027",
+    "name": "Stylus Care Kit with Solution",
+    "category": "cleaning",
+    "subcategory": "stylus-care",
+    "price": 22.99,
+    "comparePrice": 29.99,
+    "description": "The Stylus Care Kit with Solution delivers professional-grade vinyl care to keep your records sounding pristine.",
+    "longDescription": "Crafted from Brush + Cleaning Fluid, this Stylus Care Kit with Solution offers 100+ applications in a 4\" x 2\" x 1\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Brush + Cleaning Fluid",
+      "capacity": "100+ applications",
+      "dimensions": "4\" x 2\" x 1\"",
+      "weight": "0.2 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-027-1.webp",
+      "/images/products/VV-027-2.webp",
+      "/images/products/VV-027-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-027",
+    "rating": 4.5,
+    "reviewCount": 161,
+    "badge": "best",
+    "inStock": true
+  },
+  {
+    "id": "VV-028",
+    "sku": "VV-CL-028",
+    "name": "Magic Stylus Cleaner Gel",
+    "category": "cleaning",
+    "subcategory": "stylus-care",
+    "price": 16.99,
+    "comparePrice": 24.99,
+    "description": "The Magic Stylus Cleaner Gel delivers professional-grade vinyl care to keep your records sounding pristine.",
+    "longDescription": "Crafted from High-Density Gel, this Magic Stylus Cleaner Gel offers 6 months daily use in a 2\" x 2\" x 0.8\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "High-Density Gel",
+      "capacity": "6 months daily use",
+      "dimensions": "2\" x 2\" x 0.8\"",
+      "weight": "0.1 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-028-1.webp",
+      "/images/products/VV-028-2.webp",
+      "/images/products/VV-028-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-028",
+    "rating": 4.9,
+    "reviewCount": 25,
+    "badge": "new",
+    "inStock": false
+  },
+  {
+    "id": "VV-029",
+    "sku": "VV-CL-029",
+    "name": "Record Cleaning Fluid Concentrate",
+    "category": "cleaning",
+    "subcategory": "cleaning-kits",
+    "price": 18.99,
+    "comparePrice": 25.99,
+    "description": "The Record Cleaning Fluid Concentrate delivers professional-grade vinyl care to keep your records sounding pristine.",
+    "longDescription": "Crafted from Alcohol-Free Solution, this Record Cleaning Fluid Concentrate offers 500ml in a 8\" x 3\" x 3\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Alcohol-Free Solution",
+      "capacity": "500ml",
+      "dimensions": "8\" x 3\" x 3\"",
+      "weight": "1 lb"
+    },
+    "variants": [
+      {
+        "name": "Size",
+        "options": [
+          "250ml",
+          "500ml",
+          "1 Liter"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-029-1.webp",
+      "/images/products/VV-029-2.webp",
+      "/images/products/VV-029-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-029",
+    "rating": 4.6,
+    "reviewCount": 389,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-030",
+    "sku": "VV-CL-030",
+    "name": "Microfiber Record Cleaning Cloths (3-Pack)",
+    "category": "cleaning",
+    "subcategory": "brushes",
+    "price": 14.99,
+    "comparePrice": 21.99,
+    "description": "The Microfiber Record Cleaning Cloths (3-Pack) delivers professional-grade vinyl care to keep your records sounding pristine.",
+    "longDescription": "Crafted from Ultra-Fine Microfiber, this Microfiber Record Cleaning Cloths (3-Pack) offers 3 cloths in a 12\" x 12\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Ultra-Fine Microfiber",
+      "capacity": "3 cloths",
+      "dimensions": "12\" x 12\"",
+      "weight": "0.3 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-030-1.webp",
+      "/images/products/VV-030-2.webp",
+      "/images/products/VV-030-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-030",
+    "rating": 4.8,
+    "reviewCount": 338,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-031",
+    "sku": "VV-CL-031",
+    "name": "Spin-Clean Record Washer System",
+    "category": "cleaning",
+    "subcategory": "cleaning-kits",
+    "price": 79.99,
+    "comparePrice": 99.99,
+    "description": "The Spin-Clean Record Washer System delivers professional-grade vinyl care to keep your records sounding pristine.",
+    "longDescription": "Crafted from Plastic Basin + Velvet Pads, this Spin-Clean Record Washer System offers Manual bath system in a 14\" x 8\" x 6\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Plastic Basin + Velvet Pads",
+      "capacity": "Manual bath system",
+      "dimensions": "14\" x 8\" x 6\"",
+      "weight": "4 lbs"
+    },
+    "variants": [
+      {
+        "name": "Color",
+        "options": [
+          "Black",
+          "Red",
+          "Clear"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-031-1.webp",
+      "/images/products/VV-031-2.webp",
+      "/images/products/VV-031-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-031",
+    "rating": 4.9,
+    "reviewCount": 132,
+    "badge": "best",
+    "inStock": true
+  },
+  {
+    "id": "VV-032",
+    "sku": "VV-CL-032",
+    "name": "Anti-Static Vinyl Cleaning Spray",
+    "category": "cleaning",
+    "subcategory": "brushes",
+    "price": 15.99,
+    "comparePrice": 22.99,
+    "description": "The Anti-Static Vinyl Cleaning Spray delivers professional-grade vinyl care to keep your records sounding pristine.",
+    "longDescription": "Crafted from Surfactant-Free Formula, this Anti-Static Vinyl Cleaning Spray offers 8 oz bottle in a 6\" x 3\" x 2\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Surfactant-Free Formula",
+      "capacity": "8 oz bottle",
+      "dimensions": "6\" x 3\" x 2\"",
+      "weight": "0.6 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-032-1.webp",
+      "/images/products/VV-032-2.webp",
+      "/images/products/VV-032-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-032",
+    "rating": 4.7,
+    "reviewCount": 41,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-033",
+    "sku": "VV-CL-033",
+    "name": "Record Cleaning Brush with Handle",
+    "category": "cleaning",
+    "subcategory": "brushes",
+    "price": 27.99,
+    "comparePrice": 37.99,
+    "description": "The Record Cleaning Brush with Handle delivers professional-grade vinyl care to keep your records sounding pristine.",
+    "longDescription": "Crafted from Goat Hair + Wood Handle, this Record Cleaning Brush with Handle offers Lifetime use in a 9\" x 3\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Goat Hair + Wood Handle",
+      "capacity": "Lifetime use",
+      "dimensions": "9\" x 3\"",
+      "weight": "0.3 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-033-1.webp",
+      "/images/products/VV-033-2.webp",
+      "/images/products/VV-033-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-033",
+    "rating": 4.6,
+    "reviewCount": 320,
+    "badge": "new",
+    "inStock": true
+  },
+  {
+    "id": "VV-034",
+    "sku": "VV-CL-034",
+    "name": "Cotton Record Sleeves Dust Covers",
+    "category": "cleaning",
+    "subcategory": "cleaning-kits",
+    "price": 19.99,
+    "comparePrice": 29.99,
+    "description": "The Cotton Record Sleeves Dust Covers delivers professional-grade vinyl care to keep your records sounding pristine.",
+    "longDescription": "Crafted from Cotton + Anti-Static Lining, this Cotton Record Sleeves Dust Covers offers 10 pack in a 12.5\" x 12.5\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Cotton + Anti-Static Lining",
+      "capacity": "10 pack",
+      "dimensions": "12.5\" x 12.5\"",
+      "weight": "0.5 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-034-1.webp",
+      "/images/products/VV-034-2.webp",
+      "/images/products/VV-034-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-034",
+    "rating": 4.8,
+    "reviewCount": 252,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-035",
+    "sku": "VV-CL-035",
+    "name": "Professional Stylus Force Gauge",
+    "category": "cleaning",
+    "subcategory": "stylus-care",
+    "price": 34.99,
+    "comparePrice": 49.99,
+    "description": "The Professional Stylus Force Gauge delivers professional-grade vinyl care to keep your records sounding pristine.",
+    "longDescription": "Crafted from Digital Scale, this Professional Stylus Force Gauge offers 0.01g - 200g in a 3\" x 1.5\" x 0.5\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Digital Scale",
+      "capacity": "0.01g - 200g",
+      "dimensions": "3\" x 1.5\" x 0.5\"",
+      "weight": "0.2 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-035-1.webp",
+      "/images/products/VV-035-2.webp",
+      "/images/products/VV-035-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-035",
+    "rating": 4.9,
+    "reviewCount": 325,
+    "badge": "sale",
+    "inStock": true
+  },
+  {
+    "id": "VV-036",
+    "sku": "VV-CL-036",
+    "name": "Record Cleaning Sponge Kit",
+    "category": "cleaning",
+    "subcategory": "brushes",
+    "price": 16.99,
+    "comparePrice": 23.99,
+    "description": "The Record Cleaning Sponge Kit delivers professional-grade vinyl care to keep your records sounding pristine.",
+    "longDescription": "Crafted from Anti-Static Sponge, this Record Cleaning Sponge Kit offers 5 sponges in a 6\" x 4\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Anti-Static Sponge",
+      "capacity": "5 sponges",
+      "dimensions": "6\" x 4\"",
+      "weight": "0.2 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-036-1.webp",
+      "/images/products/VV-036-2.webp",
+      "/images/products/VV-036-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-036",
+    "rating": 4.9,
+    "reviewCount": 449,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-037",
+    "sku": "VV-CL-037",
+    "name": "Ultimate Vinyl Deep Cleaning Set",
+    "category": "cleaning",
+    "subcategory": "cleaning-kits",
+    "price": 89.99,
+    "comparePrice": 119.99,
+    "description": "The Ultimate Vinyl Deep Cleaning Set delivers professional-grade vinyl care to keep your records sounding pristine.",
+    "longDescription": "Crafted from Complete System, this Ultimate Vinyl Deep Cleaning Set offers Full restoration kit in a 16\" x 12\" x 6\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Complete System",
+      "capacity": "Full restoration kit",
+      "dimensions": "16\" x 12\" x 6\"",
+      "weight": "5 lbs"
+    },
+    "variants": [
+      {
+        "name": "Kit Type",
+        "options": [
+          "Basic",
+          "Advanced",
+          "Professional"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-037-1.webp",
+      "/images/products/VV-037-2.webp",
+      "/images/products/VV-037-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-037",
+    "rating": 4.7,
+    "reviewCount": 212,
+    "badge": "best",
+    "inStock": true
+  },
+  {
+    "id": "VV-038",
+    "sku": "VV-CL-038",
+    "name": "Anti-Static Gun for Records",
+    "category": "cleaning",
+    "subcategory": "brushes",
+    "price": 29.99,
+    "comparePrice": 39.99,
+    "description": "The Anti-Static Gun for Records delivers professional-grade vinyl care to keep your records sounding pristine.",
+    "longDescription": "Crafted from Plastic + Piezo Electric, this Anti-Static Gun for Records offers 50,000 uses in a 5\" x 3\" x 1\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Plastic + Piezo Electric",
+      "capacity": "50,000 uses",
+      "dimensions": "5\" x 3\" x 1\"",
+      "weight": "0.3 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-038-1.webp",
+      "/images/products/VV-038-2.webp",
+      "/images/products/VV-038-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-038",
+    "rating": 4.7,
+    "reviewCount": 373,
+    "badge": "new",
+    "inStock": false
+  },
+  {
+    "id": "VV-039",
+    "sku": "VV-CL-039",
+    "name": "Turntable Dust Cover",
+    "category": "cleaning",
+    "subcategory": "cleaning-kits",
+    "price": 39.99,
+    "comparePrice": 54.99,
+    "description": "The Turntable Dust Cover delivers professional-grade vinyl care to keep your records sounding pristine.",
+    "longDescription": "Crafted from Acrylic, this Turntable Dust Cover offers Universal fit in a 17\" x 14\" x 6\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Acrylic",
+      "capacity": "Universal fit",
+      "dimensions": "17\" x 14\" x 6\"",
+      "weight": "1.5 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-039-1.webp",
+      "/images/products/VV-039-2.webp",
+      "/images/products/VV-039-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-039",
+    "rating": 4.8,
+    "reviewCount": 385,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-040",
+    "sku": "VV-CL-040",
+    "name": "Record Inner Sleeve Replacement Pack",
+    "category": "cleaning",
+    "subcategory": "cleaning-kits",
+    "price": 21.99,
+    "comparePrice": 31.99,
+    "description": "The Record Inner Sleeve Replacement Pack delivers professional-grade vinyl care to keep your records sounding pristine.",
+    "longDescription": "Crafted from Rice Paper + Anti-Static, this Record Inner Sleeve Replacement Pack offers 50 sleeves in a 12.5\" x 12.5\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Rice Paper + Anti-Static",
+      "capacity": "50 sleeves",
+      "dimensions": "12.5\" x 12.5\"",
+      "weight": "2 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-040-1.webp",
+      "/images/products/VV-040-2.webp",
+      "/images/products/VV-040-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-040",
+    "rating": 5.0,
+    "reviewCount": 337,
+    "badge": "sale",
+    "inStock": true
+  },
+  {
+    "id": "VV-041",
+    "sku": "VV-DP-041",
+    "name": "Acrylic Album Display Stand",
+    "category": "display",
+    "subcategory": "stands",
+    "price": 34.99,
+    "comparePrice": 49.99,
+    "description": "The Acrylic Album Display Stand transforms your favorite album covers into stunning wall art and display pieces.",
+    "longDescription": "Crafted from 3/8\" Clear Acrylic, this Acrylic Album Display Stand offers 1-3 albums in a 8\" x 4\" x 6\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "3/8\" Clear Acrylic",
+      "capacity": "1-3 albums",
+      "dimensions": "8\" x 4\" x 6\"",
+      "weight": "1 lb"
+    },
+    "variants": [
+      {
+        "name": "Size",
+        "options": [
+          "Single",
+          "Double",
+          "Triple"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-041-1.webp",
+      "/images/products/VV-041-2.webp",
+      "/images/products/VV-041-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-041",
+    "rating": 4.9,
+    "reviewCount": 279,
+    "badge": "best",
+    "inStock": true
+  },
+  {
+    "id": "VV-042",
+    "sku": "VV-DP-042",
+    "name": "Walnut Wood Album Display Stand",
+    "category": "display",
+    "subcategory": "stands",
+    "price": 44.99,
+    "comparePrice": 59.99,
+    "description": "The Walnut Wood Album Display Stand transforms your favorite album covers into stunning wall art and display pieces.",
+    "longDescription": "Crafted from Solid Walnut, this Walnut Wood Album Display Stand offers 1-4 albums in a 10\" x 5\" x 7\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Solid Walnut",
+      "capacity": "1-4 albums",
+      "dimensions": "10\" x 5\" x 7\"",
+      "weight": "1.5 lbs"
+    },
+    "variants": [
+      {
+        "name": "Finish",
+        "options": [
+          "Walnut",
+          "Oak",
+          "Black"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-042-1.webp",
+      "/images/products/VV-042-2.webp",
+      "/images/products/VV-042-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-042",
+    "rating": 4.8,
+    "reviewCount": 244,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-043",
+    "sku": "VV-DP-043",
+    "name": "Floating Album Cover Frame",
+    "category": "display",
+    "subcategory": "frames",
+    "price": 49.99,
+    "comparePrice": 69.99,
+    "description": "The Floating Album Cover Frame transforms your favorite album covers into stunning wall art and display pieces.",
+    "longDescription": "Crafted from Wood Frame + Acrylic Face, this Floating Album Cover Frame offers 1 LP cover in a 13\" x 13\" x 1.5\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Wood Frame + Acrylic Face",
+      "capacity": "1 LP cover",
+      "dimensions": "13\" x 13\" x 1.5\"",
+      "weight": "2 lbs"
+    },
+    "variants": [
+      {
+        "name": "Frame Color",
+        "options": [
+          "Black",
+          "Walnut",
+          "White",
+          "Gold"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-043-1.webp",
+      "/images/products/VV-043-2.webp",
+      "/images/products/VV-043-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-043",
+    "rating": 4.5,
+    "reviewCount": 198,
+    "badge": "best",
+    "inStock": true
+  },
+  {
+    "id": "VV-044",
+    "sku": "VV-DP-044",
+    "name": "Wall-Mounted Record Display Frame",
+    "category": "display",
+    "subcategory": "frames",
+    "price": 59.99,
+    "comparePrice": 79.99,
+    "description": "The Wall-Mounted Record Display Frame transforms your favorite album covers into stunning wall art and display pieces.",
+    "longDescription": "Crafted from Aluminum Frame + Glass, this Wall-Mounted Record Display Frame offers 1 LP cover in a 13\" x 13\" x 2\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Aluminum Frame + Glass",
+      "capacity": "1 LP cover",
+      "dimensions": "13\" x 13\" x 2\"",
+      "weight": "3 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-044-1.webp",
+      "/images/products/VV-044-2.webp",
+      "/images/products/VV-044-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-044",
+    "rating": 5.0,
+    "reviewCount": 338,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-045",
+    "sku": "VV-DP-045",
+    "name": "Flip-Through Album Display Stand",
+    "category": "display",
+    "subcategory": "stands",
+    "price": 69.99,
+    "comparePrice": 89.99,
+    "description": "The Flip-Through Album Display Stand transforms your favorite album covers into stunning wall art and display pieces.",
+    "longDescription": "Crafted from Wood + Metal Rods, this Flip-Through Album Display Stand offers 8-12 albums in a 14\" x 8\" x 10\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Wood + Metal Rods",
+      "capacity": "8-12 albums",
+      "dimensions": "14\" x 8\" x 10\"",
+      "weight": "4 lbs"
+    },
+    "variants": [
+      {
+        "name": "Wood",
+        "options": [
+          "Walnut",
+          "Oak",
+          "Black"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-045-1.webp",
+      "/images/products/VV-045-2.webp",
+      "/images/products/VV-045-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-045",
+    "rating": 4.9,
+    "reviewCount": 161,
+    "badge": "new",
+    "inStock": true
+  },
+  {
+    "id": "VV-046",
+    "sku": "VV-DP-046",
+    "name": "Triple Album Wall Display Shelf",
+    "category": "display",
+    "subcategory": "stands",
+    "price": 79.99,
+    "comparePrice": 99.99,
+    "description": "The Triple Album Wall Display Shelf transforms your favorite album covers into stunning wall art and display pieces.",
+    "longDescription": "Crafted from Solid Oak, this Triple Album Wall Display Shelf offers 3 albums in a 40\" x 4\" x 13\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Solid Oak",
+      "capacity": "3 albums",
+      "dimensions": "40\" x 4\" x 13\"",
+      "weight": "6 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-046-1.webp",
+      "/images/products/VV-046-2.webp",
+      "/images/products/VV-046-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-046",
+    "rating": 4.6,
+    "reviewCount": 62,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-047",
+    "sku": "VV-DP-047",
+    "name": "Vinyl Record Clock (Non-Playing)",
+    "category": "display",
+    "subcategory": "stands",
+    "price": 54.99,
+    "comparePrice": 74.99,
+    "description": "The Vinyl Record Clock (Non-Playing) transforms your favorite album covers into stunning wall art and display pieces.",
+    "longDescription": "Crafted from Recycled Vinyl + Clock Mechanism, this Vinyl Record Clock (Non-Playing) offers Wall clock in a 12\" diameter form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Recycled Vinyl + Clock Mechanism",
+      "capacity": "Wall clock",
+      "dimensions": "12\" diameter",
+      "weight": "1 lb"
+    },
+    "variants": [
+      {
+        "name": "Design",
+        "options": [
+          "Minimal",
+          "Numbers",
+          "Geometric"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-047-1.webp",
+      "/images/products/VV-047-2.webp",
+      "/images/products/VV-047-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-047",
+    "rating": 5.0,
+    "reviewCount": 196,
+    "badge": "new",
+    "inStock": true
+  },
+  {
+    "id": "VV-048",
+    "sku": "VV-DP-048",
+    "name": "Gold-Trimmed Album Frame",
+    "category": "display",
+    "subcategory": "frames",
+    "price": 69.99,
+    "comparePrice": 89.99,
+    "description": "The Gold-Trimmed Album Frame transforms your favorite album covers into stunning wall art and display pieces.",
+    "longDescription": "Crafted from Wood + Gold Leaf Trim, this Gold-Trimmed Album Frame offers 1 LP cover in a 13\" x 13\" x 1.5\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Wood + Gold Leaf Trim",
+      "capacity": "1 LP cover",
+      "dimensions": "13\" x 13\" x 1.5\"",
+      "weight": "2.5 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-048-1.webp",
+      "/images/products/VV-048-2.webp",
+      "/images/products/VV-048-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-048",
+    "rating": 4.5,
+    "reviewCount": 49,
+    "badge": "sale",
+    "inStock": false
+  },
+  {
+    "id": "VV-049",
+    "sku": "VV-DP-049",
+    "name": "Desktop Now Playing Stand",
+    "category": "display",
+    "subcategory": "stands",
+    "price": 29.99,
+    "comparePrice": 39.99,
+    "description": "The Desktop Now Playing Stand transforms your favorite album covers into stunning wall art and display pieces.",
+    "longDescription": "Crafted from Acrylic, this Desktop Now Playing Stand offers 1 LP in a 7\" x 4\" x 5\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Acrylic",
+      "capacity": "1 LP",
+      "dimensions": "7\" x 4\" x 5\"",
+      "weight": "0.5 lbs"
+    },
+    "variants": [
+      {
+        "name": "Color",
+        "options": [
+          "Clear",
+          "Black",
+          "Gold"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-049-1.webp",
+      "/images/products/VV-049-2.webp",
+      "/images/products/VV-049-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-049",
+    "rating": 4.6,
+    "reviewCount": 350,
+    "badge": "best",
+    "inStock": true
+  },
+  {
+    "id": "VV-050",
+    "sku": "VV-DP-050",
+    "name": "Gallery Wall Album Frame Set (3-Pack)",
+    "category": "display",
+    "subcategory": "frames",
+    "price": 129.99,
+    "comparePrice": 169.99,
+    "description": "The Gallery Wall Album Frame Set (3-Pack) transforms your favorite album covers into stunning wall art and display pieces.",
+    "longDescription": "Crafted from Wood Frames, this Gallery Wall Album Frame Set (3-Pack) offers 3 LP covers in a 3 x 13\" x 13\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Wood Frames",
+      "capacity": "3 LP covers",
+      "dimensions": "3 x 13\" x 13\"",
+      "weight": "7 lbs"
+    },
+    "variants": [
+      {
+        "name": "Finish",
+        "options": [
+          "Black",
+          "Walnut",
+          "Mixed"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-050-1.webp",
+      "/images/products/VV-050-2.webp",
+      "/images/products/VV-050-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-050",
+    "rating": 4.5,
+    "reviewCount": 90,
+    "badge": "sale",
+    "inStock": true
+  },
+  {
+    "id": "VV-051",
+    "sku": "VV-DP-051",
+    "name": "Record Coat: Display Sleeve Protector",
+    "category": "display",
+    "subcategory": "frames",
+    "price": 24.99,
+    "comparePrice": 34.99,
+    "description": "The Record Coat: Display Sleeve Protector transforms your favorite album covers into stunning wall art and display pieces.",
+    "longDescription": "Crafted from Clear PVC, this Record Coat: Display Sleeve Protector offers 5 protectors in a 12.5\" x 12.5\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Clear PVC",
+      "capacity": "5 protectors",
+      "dimensions": "12.5\" x 12.5\"",
+      "weight": "0.3 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-051-1.webp",
+      "/images/products/VV-051-2.webp",
+      "/images/products/VV-051-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-051",
+    "rating": 4.6,
+    "reviewCount": 279,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-052",
+    "sku": "VV-DP-052",
+    "name": "Acrylic Easel Stand for Albums",
+    "category": "display",
+    "subcategory": "stands",
+    "price": 19.99,
+    "comparePrice": 27.99,
+    "description": "The Acrylic Easel Stand for Albums transforms your favorite album covers into stunning wall art and display pieces.",
+    "longDescription": "Crafted from 3/16\" Acrylic, this Acrylic Easel Stand for Albums offers 1 album in a 8\" x 3\" x 6\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "3/16\" Acrylic",
+      "capacity": "1 album",
+      "dimensions": "8\" x 3\" x 6\"",
+      "weight": "0.5 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-052-1.webp",
+      "/images/products/VV-052-2.webp",
+      "/images/products/VV-052-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-052",
+    "rating": 4.6,
+    "reviewCount": 453,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-053",
+    "sku": "VV-DP-053",
+    "name": "Wooden LP Cradle Display",
+    "category": "display",
+    "subcategory": "stands",
+    "price": 39.99,
+    "comparePrice": 52.99,
+    "description": "The Wooden LP Cradle Display transforms your favorite album covers into stunning wall art and display pieces.",
+    "longDescription": "Crafted from Cherry Wood, this Wooden LP Cradle Display offers 1 LP in a 9\" x 4\" x 7\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Cherry Wood",
+      "capacity": "1 LP",
+      "dimensions": "9\" x 4\" x 7\"",
+      "weight": "1 lb"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-053-1.webp",
+      "/images/products/VV-053-2.webp",
+      "/images/products/VV-053-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-053",
+    "rating": 4.7,
+    "reviewCount": 159,
+    "badge": "new",
+    "inStock": true
+  },
+  {
+    "id": "VV-054",
+    "sku": "VV-DP-054",
+    "name": "Magnetic Floating Record Frame",
+    "category": "display",
+    "subcategory": "frames",
+    "price": 79.99,
+    "comparePrice": 99.99,
+    "description": "The Magnetic Floating Record Frame transforms your favorite album covers into stunning wall art and display pieces.",
+    "longDescription": "Crafted from Acrylic + Magnets, this Magnetic Floating Record Frame offers 1 LP cover in a 13\" x 13\" x 1\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Acrylic + Magnets",
+      "capacity": "1 LP cover",
+      "dimensions": "13\" x 13\" x 1\"",
+      "weight": "2 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-054-1.webp",
+      "/images/products/VV-054-2.webp",
+      "/images/products/VV-054-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-054",
+    "rating": 4.9,
+    "reviewCount": 94,
+    "badge": "new",
+    "inStock": true
+  },
+  {
+    "id": "VV-055",
+    "sku": "VV-DP-055",
+    "name": "Vinyl Record Wall Display Rail",
+    "category": "display",
+    "subcategory": "stands",
+    "price": 89.99,
+    "comparePrice": 119.99,
+    "description": "The Vinyl Record Wall Display Rail transforms your favorite album covers into stunning wall art and display pieces.",
+    "longDescription": "Crafted from Aluminum Rail, this Vinyl Record Wall Display Rail offers 6 albums in a 48\" x 3\" x 12\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Aluminum Rail",
+      "capacity": "6 albums",
+      "dimensions": "48\" x 3\" x 12\"",
+      "weight": "5 lbs"
+    },
+    "variants": [
+      {
+        "name": "Length",
+        "options": [
+          "24 inch",
+          "36 inch",
+          "48 inch"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-055-1.webp",
+      "/images/products/VV-055-2.webp",
+      "/images/products/VV-055-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-055",
+    "rating": 4.8,
+    "reviewCount": 320,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-056",
+    "sku": "VV-DP-056",
+    "name": "Hexagonal Honeycomb Display Shelf",
+    "category": "display",
+    "subcategory": "stands",
+    "price": 59.99,
+    "comparePrice": 79.99,
+    "description": "The Hexagonal Honeycomb Display Shelf transforms your favorite album covers into stunning wall art and display pieces.",
+    "longDescription": "Crafted from MDF + Matte Finish, this Hexagonal Honeycomb Display Shelf offers 3 LPs in a 20\" x 18\" x 5\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "MDF + Matte Finish",
+      "capacity": "3 LPs",
+      "dimensions": "20\" x 18\" x 5\"",
+      "weight": "4 lbs"
+    },
+    "variants": [
+      {
+        "name": "Color",
+        "options": [
+          "White",
+          "Black",
+          "Walnut"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-056-1.webp",
+      "/images/products/VV-056-2.webp",
+      "/images/products/VV-056-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-056",
+    "rating": 4.6,
+    "reviewCount": 400,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-057",
+    "sku": "VV-DP-057",
+    "name": "Minimalist Steel Album Stand",
+    "category": "display",
+    "subcategory": "stands",
+    "price": 27.99,
+    "comparePrice": 37.99,
+    "description": "The Minimalist Steel Album Stand transforms your favorite album covers into stunning wall art and display pieces.",
+    "longDescription": "Crafted from Powder-Coated Steel Wire, this Minimalist Steel Album Stand offers 1-2 albums in a 8\" x 3\" x 5\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Powder-Coated Steel Wire",
+      "capacity": "1-2 albums",
+      "dimensions": "8\" x 3\" x 5\"",
+      "weight": "0.5 lbs"
+    },
+    "variants": [
+      {
+        "name": "Color",
+        "options": [
+          "Black",
+          "Gold",
+          "Silver"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-057-1.webp",
+      "/images/products/VV-057-2.webp",
+      "/images/products/VV-057-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-057",
+    "rating": 5.0,
+    "reviewCount": 461,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-058",
+    "sku": "VV-DP-058",
+    "name": "Collector's Shadow Box Frame",
+    "category": "display",
+    "subcategory": "frames",
+    "price": 89.99,
+    "comparePrice": 119.99,
+    "description": "The Collector's Shadow Box Frame transforms your favorite album covers into stunning wall art and display pieces.",
+    "longDescription": "Crafted from Deep Wood Frame + Glass, this Collector's Shadow Box Frame offers 1 LP + sleeve in a 14\" x 14\" x 2\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Deep Wood Frame + Glass",
+      "capacity": "1 LP + sleeve",
+      "dimensions": "14\" x 14\" x 2\"",
+      "weight": "4 lbs"
+    },
+    "variants": [
+      {
+        "name": "Finish",
+        "options": [
+          "Black",
+          "Walnut",
+          "Natural"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-058-1.webp",
+      "/images/products/VV-058-2.webp",
+      "/images/products/VV-058-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-058",
+    "rating": 4.7,
+    "reviewCount": 420,
+    "badge": "sale",
+    "inStock": false
+  },
+  {
+    "id": "VV-059",
+    "sku": "VV-DP-059",
+    "name": "Rotating Album Display Base",
+    "category": "display",
+    "subcategory": "stands",
+    "price": 44.99,
+    "comparePrice": 59.99,
+    "description": "The Rotating Album Display Base transforms your favorite album covers into stunning wall art and display pieces.",
+    "longDescription": "Crafted from Wood + Steel Bearing, this Rotating Album Display Base offers 1 LP in a 8\" diameter x 2\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Wood + Steel Bearing",
+      "capacity": "1 LP",
+      "dimensions": "8\" diameter x 2\"",
+      "weight": "1.5 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-059-1.webp",
+      "/images/products/VV-059-2.webp",
+      "/images/products/VV-059-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-059",
+    "rating": 4.6,
+    "reviewCount": 329,
+    "badge": "new",
+    "inStock": true
+  },
+  {
+    "id": "VV-060",
+    "sku": "VV-DP-060",
+    "name": "Multi-Album Floor Display Easel",
+    "category": "display",
+    "subcategory": "stands",
+    "price": 99.99,
+    "comparePrice": 129.99,
+    "description": "The Multi-Album Floor Display Easel transforms your favorite album covers into stunning wall art and display pieces.",
+    "longDescription": "Crafted from Solid Wood + Brass, this Multi-Album Floor Display Easel offers 5 albums in a 18\" x 14\" x 48\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Solid Wood + Brass",
+      "capacity": "5 albums",
+      "dimensions": "18\" x 14\" x 48\"",
+      "weight": "12 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-060-1.webp",
+      "/images/products/VV-060-2.webp",
+      "/images/products/VV-060-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-060",
+    "rating": 5.0,
+    "reviewCount": 92,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-061",
+    "sku": "VV-TT-061",
+    "name": "Anti-Vibration Turntable Pads",
+    "category": "turntable",
+    "subcategory": "setup",
+    "price": 29.99,
+    "comparePrice": 39.99,
+    "description": "The Anti-Vibration Turntable Pads enhances your turntable performance with precision engineering.",
+    "longDescription": "Crafted from Isolation Silicone, this Anti-Vibration Turntable Pads offers Set of 4 pads in a 2\" diameter x 0.8\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Isolation Silicone",
+      "capacity": "Set of 4 pads",
+      "dimensions": "2\" diameter x 0.8\"",
+      "weight": "0.3 lbs"
+    },
+    "variants": [
+      {
+        "name": "Color",
+        "options": [
+          "Black",
+          "Grey",
+          "Blue"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-061-1.webp",
+      "/images/products/VV-061-2.webp",
+      "/images/products/VV-061-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-061",
+    "rating": 5.0,
+    "reviewCount": 145,
+    "badge": "best",
+    "inStock": true
+  },
+  {
+    "id": "VV-062",
+    "sku": "VV-TT-062",
+    "name": "Cork Turntable Mat",
+    "category": "turntable",
+    "subcategory": "setup",
+    "price": 19.99,
+    "comparePrice": 27.99,
+    "description": "The Cork Turntable Mat enhances your turntable performance with precision engineering.",
+    "longDescription": "Crafted from Natural Cork, this Cork Turntable Mat offers Universal fit in a 11.5\" diameter x 0.15\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Natural Cork",
+      "capacity": "Universal fit",
+      "dimensions": "11.5\" diameter x 0.15\"",
+      "weight": "0.2 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-062-1.webp",
+      "/images/products/VV-062-2.webp",
+      "/images/products/VV-062-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-062",
+    "rating": 4.9,
+    "reviewCount": 69,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-063",
+    "sku": "VV-TT-063",
+    "name": "Rubber Turntable Mat Premium",
+    "category": "turntable",
+    "subcategory": "setup",
+    "price": 24.99,
+    "comparePrice": 32.99,
+    "description": "The Rubber Turntable Mat Premium enhances your turntable performance with precision engineering.",
+    "longDescription": "Crafted from High-Density Rubber, this Rubber Turntable Mat Premium offers Universal fit in a 11.5\" diameter x 0.2\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "High-Density Rubber",
+      "capacity": "Universal fit",
+      "dimensions": "11.5\" diameter x 0.2\"",
+      "weight": "0.4 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-063-1.webp",
+      "/images/products/VV-063-2.webp",
+      "/images/products/VV-063-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-063",
+    "rating": 4.6,
+    "reviewCount": 24,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-064",
+    "sku": "VV-TT-064",
+    "name": "Record Weight Stabilizer",
+    "category": "turntable",
+    "subcategory": "setup",
+    "price": 39.99,
+    "comparePrice": 54.99,
+    "description": "The Record Weight Stabilizer enhances your turntable performance with precision engineering.",
+    "longDescription": "Crafted from Stainless Steel + Felt Base, this Record Weight Stabilizer offers Universal spindle in a 2.5\" diameter x 1\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Stainless Steel + Felt Base",
+      "capacity": "Universal spindle",
+      "dimensions": "2.5\" diameter x 1\"",
+      "weight": "1 lb"
+    },
+    "variants": [
+      {
+        "name": "Finish",
+        "options": [
+          "Silver",
+          "Black",
+          "Gold"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-064-1.webp",
+      "/images/products/VV-064-2.webp",
+      "/images/products/VV-064-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-064",
+    "rating": 4.8,
+    "reviewCount": 24,
+    "badge": "best",
+    "inStock": true
+  },
+  {
+    "id": "VV-065",
+    "sku": "VV-TT-065",
+    "name": "Aluminum Record Weight Clamp",
+    "category": "turntable",
+    "subcategory": "setup",
+    "price": 49.99,
+    "comparePrice": 69.99,
+    "description": "The Aluminum Record Weight Clamp enhances your turntable performance with precision engineering.",
+    "longDescription": "Crafted from CNC Aluminum, this Aluminum Record Weight Clamp offers Universal spindle in a 3\" diameter x 1.2\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "CNC Aluminum",
+      "capacity": "Universal spindle",
+      "dimensions": "3\" diameter x 1.2\"",
+      "weight": "0.8 lbs"
+    },
+    "variants": [
+      {
+        "name": "Color",
+        "options": [
+          "Silver",
+          "Black",
+          "Gunmetal"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-065-1.webp",
+      "/images/products/VV-065-2.webp",
+      "/images/products/VV-065-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-065",
+    "rating": 4.8,
+    "reviewCount": 306,
+    "badge": "new",
+    "inStock": true
+  },
+  {
+    "id": "VV-066",
+    "sku": "VV-TT-066",
+    "name": "Felt Turntable Slipmat",
+    "category": "turntable",
+    "subcategory": "setup",
+    "price": 14.99,
+    "comparePrice": 21.99,
+    "description": "The Felt Turntable Slipmat enhances your turntable performance with precision engineering.",
+    "longDescription": "Crafted from Wool Felt, this Felt Turntable Slipmat offers Universal 12\" in a 11.5\" diameter form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Wool Felt",
+      "capacity": "Universal 12\"",
+      "dimensions": "11.5\" diameter",
+      "weight": "0.15 lbs"
+    },
+    "variants": [
+      {
+        "name": "Color",
+        "options": [
+          "Black",
+          "Grey",
+          "Cream",
+          "Gold"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-066-1.webp",
+      "/images/products/VV-066-2.webp",
+      "/images/products/VV-066-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-066",
+    "rating": 5.0,
+    "reviewCount": 419,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-067",
+    "sku": "VV-TT-067",
+    "name": "Turntable Isolation Platform",
+    "category": "turntable",
+    "subcategory": "setup",
+    "price": 119.99,
+    "comparePrice": 149.99,
+    "description": "The Turntable Isolation Platform enhances your turntable performance with precision engineering.",
+    "longDescription": "Crafted from MDF + Sorbothane Feet, this Turntable Isolation Platform offers Up to 25 lbs in a 15\" x 13\" x 1.5\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "MDF + Sorbothane Feet",
+      "capacity": "Up to 25 lbs",
+      "dimensions": "15\" x 13\" x 1.5\"",
+      "weight": "6 lbs"
+    },
+    "variants": [
+      {
+        "name": "Finish",
+        "options": [
+          "Black",
+          "Walnut"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-067-1.webp",
+      "/images/products/VV-067-2.webp",
+      "/images/products/VV-067-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-067",
+    "rating": 4.7,
+    "reviewCount": 83,
+    "badge": "sale",
+    "inStock": true
+  },
+  {
+    "id": "VV-068",
+    "sku": "VV-TT-068",
+    "name": "Cable Management Clips (12-Pack)",
+    "category": "turntable",
+    "subcategory": "cable-org",
+    "price": 12.99,
+    "comparePrice": 18.99,
+    "description": "The Cable Management Clips (12-Pack) enhances your turntable performance with precision engineering.",
+    "longDescription": "Crafted from Silicone, this Cable Management Clips (12-Pack) offers 12 clips in a 2\" x 1\" each form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Silicone",
+      "capacity": "12 clips",
+      "dimensions": "2\" x 1\" each",
+      "weight": "0.2 lbs"
+    },
+    "variants": [
+      {
+        "name": "Color",
+        "options": [
+          "Black",
+          "White",
+          "Mixed"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-068-1.webp",
+      "/images/products/VV-068-2.webp",
+      "/images/products/VV-068-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-068",
+    "rating": 4.7,
+    "reviewCount": 290,
+    "badge": null,
+    "inStock": false
+  },
+  {
+    "id": "VV-069",
+    "sku": "VV-TT-069",
+    "name": "Audio Cable Organizer Wrap",
+    "category": "turntable",
+    "subcategory": "cable-org",
+    "price": 15.99,
+    "comparePrice": 22.99,
+    "description": "The Audio Cable Organizer Wrap enhances your turntable performance with precision engineering.",
+    "longDescription": "Crafted from Velcro + Neoprene, this Audio Cable Organizer Wrap offers 6 wraps in a 8\" x 2\" each form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Velcro + Neoprene",
+      "capacity": "6 wraps",
+      "dimensions": "8\" x 2\" each",
+      "weight": "0.3 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-069-1.webp",
+      "/images/products/VV-069-2.webp",
+      "/images/products/VV-069-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-069",
+    "rating": 4.9,
+    "reviewCount": 407,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-070",
+    "sku": "VV-TT-070",
+    "name": "Premium RCA Audio Cables",
+    "category": "turntable",
+    "subcategory": "cable-org",
+    "price": 34.99,
+    "comparePrice": 49.99,
+    "description": "The Premium RCA Audio Cables enhances your turntable performance with precision engineering.",
+    "longDescription": "Crafted from OFC Copper + Gold Plated, this Premium RCA Audio Cables offers 3ft pair in a 36\" length form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "OFC Copper + Gold Plated",
+      "capacity": "3ft pair",
+      "dimensions": "36\" length",
+      "weight": "0.5 lbs"
+    },
+    "variants": [
+      {
+        "name": "Length",
+        "options": [
+          "3ft",
+          "6ft",
+          "10ft"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-070-1.webp",
+      "/images/products/VV-070-2.webp",
+      "/images/products/VV-070-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-070",
+    "rating": 5.0,
+    "reviewCount": 425,
+    "badge": "best",
+    "inStock": true
+  },
+  {
+    "id": "VV-071",
+    "sku": "VV-TT-071",
+    "name": "Headphone Stand Wooden",
+    "category": "turntable",
+    "subcategory": "listening",
+    "price": 34.99,
+    "comparePrice": 44.99,
+    "description": "The Headphone Stand Wooden enhances your turntable performance with precision engineering.",
+    "longDescription": "Crafted from Walnut Wood, this Headphone Stand Wooden offers 1 headphone in a 6\" x 4\" x 10\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Walnut Wood",
+      "capacity": "1 headphone",
+      "dimensions": "6\" x 4\" x 10\"",
+      "weight": "1 lb"
+    },
+    "variants": [
+      {
+        "name": "Wood",
+        "options": [
+          "Walnut",
+          "Oak",
+          "Black"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-071-1.webp",
+      "/images/products/VV-071-2.webp",
+      "/images/products/VV-071-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-071",
+    "rating": 4.8,
+    "reviewCount": 476,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-072",
+    "sku": "VV-TT-072",
+    "name": "Aluminum Headphone Stand",
+    "category": "turntable",
+    "subcategory": "listening",
+    "price": 29.99,
+    "comparePrice": 39.99,
+    "description": "The Aluminum Headphone Stand enhances your turntable performance with precision engineering.",
+    "longDescription": "Crafted from CNC Aluminum, this Aluminum Headphone Stand offers 1 headphone in a 5\" x 4\" x 9\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "CNC Aluminum",
+      "capacity": "1 headphone",
+      "dimensions": "5\" x 4\" x 9\"",
+      "weight": "0.8 lbs"
+    },
+    "variants": [
+      {
+        "name": "Color",
+        "options": [
+          "Silver",
+          "Black",
+          "Space Gray"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-072-1.webp",
+      "/images/products/VV-072-2.webp",
+      "/images/products/VV-072-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-072",
+    "rating": 4.6,
+    "reviewCount": 233,
+    "badge": "new",
+    "inStock": true
+  },
+  {
+    "id": "VV-073",
+    "sku": "VV-TT-073",
+    "name": "Remote Control Holder",
+    "category": "turntable",
+    "subcategory": "listening",
+    "price": 19.99,
+    "comparePrice": 27.99,
+    "description": "The Remote Control Holder enhances your turntable performance with precision engineering.",
+    "longDescription": "Crafted from Leather + MDF, this Remote Control Holder offers 4 remotes in a 7\" x 4\" x 5\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Leather + MDF",
+      "capacity": "4 remotes",
+      "dimensions": "7\" x 4\" x 5\"",
+      "weight": "0.5 lbs"
+    },
+    "variants": [
+      {
+        "name": "Color",
+        "options": [
+          "Black",
+          "Brown",
+          "Tan"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-073-1.webp",
+      "/images/products/VV-073-2.webp",
+      "/images/products/VV-073-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-073",
+    "rating": 4.8,
+    "reviewCount": 328,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-074",
+    "sku": "VV-TT-074",
+    "name": "Turntable Bubble Level",
+    "category": "turntable",
+    "subcategory": "setup",
+    "price": 9.99,
+    "comparePrice": 14.99,
+    "description": "The Turntable Bubble Level enhances your turntable performance with precision engineering.",
+    "longDescription": "Crafted from Acrylic + Liquid, this Turntable Bubble Level offers 1 level in a 2\" diameter form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Acrylic + Liquid",
+      "capacity": "1 level",
+      "dimensions": "2\" diameter",
+      "weight": "0.1 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-074-1.webp",
+      "/images/products/VV-074-2.webp",
+      "/images/products/VV-074-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-074",
+    "rating": 4.6,
+    "reviewCount": 401,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-075",
+    "sku": "VV-TT-075",
+    "name": "Anti-Static Turntable Mat",
+    "category": "turntable",
+    "subcategory": "setup",
+    "price": 27.99,
+    "comparePrice": 37.99,
+    "description": "The Anti-Static Turntable Mat enhances your turntable performance with precision engineering.",
+    "longDescription": "Crafted from Carbon-Infused Rubber, this Anti-Static Turntable Mat offers Universal 12\" in a 11.5\" diameter form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Carbon-Infused Rubber",
+      "capacity": "Universal 12\"",
+      "dimensions": "11.5\" diameter",
+      "weight": "0.3 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-075-1.webp",
+      "/images/products/VV-075-2.webp",
+      "/images/products/VV-075-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-075",
+    "rating": 4.7,
+    "reviewCount": 298,
+    "badge": "new",
+    "inStock": true
+  },
+  {
+    "id": "VV-076",
+    "sku": "VV-TT-076",
+    "name": "Record Spindle Adapter Set",
+    "category": "turntable",
+    "subcategory": "setup",
+    "price": 11.99,
+    "comparePrice": 16.99,
+    "description": "The Record Spindle Adapter Set enhances your turntable performance with precision engineering.",
+    "longDescription": "Crafted from Aluminum, this Record Spindle Adapter Set offers 45 RPM adapters in a 1.5\" diameter form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Aluminum",
+      "capacity": "45 RPM adapters",
+      "dimensions": "1.5\" diameter",
+      "weight": "0.1 lbs"
+    },
+    "variants": [
+      {
+        "name": "Style",
+        "options": [
+          "Standard",
+          "Pop-Up",
+          "Spider"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-076-1.webp",
+      "/images/products/VV-076-2.webp",
+      "/images/products/VV-076-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-076",
+    "rating": 4.6,
+    "reviewCount": 346,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-077",
+    "sku": "VV-TT-077",
+    "name": "Cable Sleeve Management System",
+    "category": "turntable",
+    "subcategory": "cable-org",
+    "price": 17.99,
+    "comparePrice": 24.99,
+    "description": "The Cable Sleeve Management System enhances your turntable performance with precision engineering.",
+    "longDescription": "Crafted from Neoprene, this Cable Sleeve Management System offers 6ft sleeve in a 72\" x 4\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Neoprene",
+      "capacity": "6ft sleeve",
+      "dimensions": "72\" x 4\"",
+      "weight": "0.4 lbs"
+    },
+    "variants": [
+      {
+        "name": "Color",
+        "options": [
+          "Black",
+          "Grey"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-077-1.webp",
+      "/images/products/VV-077-2.webp",
+      "/images/products/VV-077-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-077",
+    "rating": 4.7,
+    "reviewCount": 439,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-078",
+    "sku": "VV-TT-078",
+    "name": "Turntable Dust Brush Set",
+    "category": "turntable",
+    "subcategory": "setup",
+    "price": 18.99,
+    "comparePrice": 25.99,
+    "description": "The Turntable Dust Brush Set enhances your turntable performance with precision engineering.",
+    "longDescription": "Crafted from Goat Hair + Microfiber, this Turntable Dust Brush Set offers 3 piece set in a Various form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Goat Hair + Microfiber",
+      "capacity": "3 piece set",
+      "dimensions": "Various",
+      "weight": "0.3 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-078-1.webp",
+      "/images/products/VV-078-2.webp",
+      "/images/products/VV-078-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-078",
+    "rating": 4.8,
+    "reviewCount": 264,
+    "badge": null,
+    "inStock": false
+  },
+  {
+    "id": "VV-079",
+    "sku": "VV-TT-079",
+    "name": "Ground Wire Upgrade Kit",
+    "category": "turntable",
+    "subcategory": "cable-org",
+    "price": 14.99,
+    "comparePrice": 21.99,
+    "description": "The Ground Wire Upgrade Kit enhances your turntable performance with precision engineering.",
+    "longDescription": "Crafted from OFC Copper + Spade Lugs, this Ground Wire Upgrade Kit offers Universal ground in a 36\" length form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "OFC Copper + Spade Lugs",
+      "capacity": "Universal ground",
+      "dimensions": "36\" length",
+      "weight": "0.2 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-079-1.webp",
+      "/images/products/VV-079-2.webp",
+      "/images/products/VV-079-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-079",
+    "rating": 4.5,
+    "reviewCount": 289,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-080",
+    "sku": "VV-TT-080",
+    "name": "Turntable Spirit Level Trio",
+    "category": "turntable",
+    "subcategory": "setup",
+    "price": 19.99,
+    "comparePrice": 27.99,
+    "description": "The Turntable Spirit Level Trio enhances your turntable performance with precision engineering.",
+    "longDescription": "Crafted from Aluminum Housing, this Turntable Spirit Level Trio offers 3 levels in a 2\" each form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Aluminum Housing",
+      "capacity": "3 levels",
+      "dimensions": "2\" each",
+      "weight": "0.3 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-080-1.webp",
+      "/images/products/VV-080-2.webp",
+      "/images/products/VV-080-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-080",
+    "rating": 4.8,
+    "reviewCount": 322,
+    "badge": "sale",
+    "inStock": true
+  },
+  {
+    "id": "VV-081",
+    "sku": "VV-LR-081",
+    "name": "Speaker Stand Pair",
+    "category": "listening-room",
+    "subcategory": "furniture",
+    "price": 149.99,
+    "comparePrice": 199.99,
+    "description": "The Speaker Stand Pair elevates your listening space with thoughtful design and premium materials.",
+    "longDescription": "Crafted from MDF + Steel, this Speaker Stand Pair offers Pair 50 lbs each in a 12\" x 12\" x 28\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "MDF + Steel",
+      "capacity": "Pair 50 lbs each",
+      "dimensions": "12\" x 12\" x 28\"",
+      "weight": "24 lbs"
+    },
+    "variants": [
+      {
+        "name": "Finish",
+        "options": [
+          "Black",
+          "Walnut",
+          "White"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-081-1.webp",
+      "/images/products/VV-081-2.webp",
+      "/images/products/VV-081-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-081",
+    "rating": 4.9,
+    "reviewCount": 351,
+    "badge": "best",
+    "inStock": true
+  },
+  {
+    "id": "VV-082",
+    "sku": "VV-LR-082",
+    "name": "Ambient LED Strip for Shelf",
+    "category": "listening-room",
+    "subcategory": "lighting",
+    "price": 29.99,
+    "comparePrice": 39.99,
+    "description": "The Ambient LED Strip for Shelf elevates your listening space with thoughtful design and premium materials.",
+    "longDescription": "Crafted from LED + Remote, this Ambient LED Strip for Shelf offers 6.6ft strip in a 78\" length form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "LED + Remote",
+      "capacity": "6.6ft strip",
+      "dimensions": "78\" length",
+      "weight": "0.5 lbs"
+    },
+    "variants": [
+      {
+        "name": "Color Temp",
+        "options": [
+          "Warm White",
+          "RGB",
+          "Tunable"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-082-1.webp",
+      "/images/products/VV-082-2.webp",
+      "/images/products/VV-082-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-082",
+    "rating": 5.0,
+    "reviewCount": 433,
+    "badge": "new",
+    "inStock": true
+  },
+  {
+    "id": "VV-083",
+    "sku": "VV-LR-083",
+    "name": "Vintage Edison Bulb String Lights",
+    "category": "listening-room",
+    "subcategory": "lighting",
+    "price": 24.99,
+    "comparePrice": 34.99,
+    "description": "The Vintage Edison Bulb String Lights elevates your listening space with thoughtful design and premium materials.",
+    "longDescription": "Crafted from Edison LED Bulbs, this Vintage Edison Bulb String Lights offers 10 bulbs 12ft in a 144\" length form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Edison LED Bulbs",
+      "capacity": "10 bulbs 12ft",
+      "dimensions": "144\" length",
+      "weight": "1 lb"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-083-1.webp",
+      "/images/products/VV-083-2.webp",
+      "/images/products/VV-083-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-083",
+    "rating": 4.9,
+    "reviewCount": 133,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-084",
+    "sku": "VV-LR-084",
+    "name": "Record Stand with Storage",
+    "category": "listening-room",
+    "subcategory": "furniture",
+    "price": 199.99,
+    "comparePrice": 259.99,
+    "description": "The Record Stand with Storage elevates your listening space with thoughtful design and premium materials.",
+    "longDescription": "Crafted from Solid Pine + Metal, this Record Stand with Storage offers 80 records + turntable in a 20\" x 16\" x 32\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Solid Pine + Metal",
+      "capacity": "80 records + turntable",
+      "dimensions": "20\" x 16\" x 32\"",
+      "weight": "35 lbs"
+    },
+    "variants": [
+      {
+        "name": "Finish",
+        "options": [
+          "Natural",
+          "Dark Walnut",
+          "Black"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-084-1.webp",
+      "/images/products/VV-084-2.webp",
+      "/images/products/VV-084-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-084",
+    "rating": 4.8,
+    "reviewCount": 385,
+    "badge": "sale",
+    "inStock": true
+  },
+  {
+    "id": "VV-085",
+    "sku": "VV-LR-085",
+    "name": "Wall Art: Vinyl Groove Print",
+    "category": "listening-room",
+    "subcategory": "organization",
+    "price": 44.99,
+    "comparePrice": 59.99,
+    "description": "The Wall Art: Vinyl Groove Print elevates your listening space with thoughtful design and premium materials.",
+    "longDescription": "Crafted from Canvas Print, this Wall Art: Vinyl Groove Print offers 24\" x 36\" in a 24\" x 36\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Canvas Print",
+      "capacity": "24\" x 36\"",
+      "dimensions": "24\" x 36\"",
+      "weight": "3 lbs"
+    },
+    "variants": [
+      {
+        "name": "Size",
+        "options": [
+          "16x24",
+          "24x36",
+          "36x48"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-085-1.webp",
+      "/images/products/VV-085-2.webp",
+      "/images/products/VV-085-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-085",
+    "rating": 4.7,
+    "reviewCount": 401,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-086",
+    "sku": "VV-LR-086",
+    "name": "Cable Floor Cover Strip",
+    "category": "listening-room",
+    "subcategory": "organization",
+    "price": 19.99,
+    "comparePrice": 27.99,
+    "description": "The Cable Floor Cover Strip elevates your listening space with thoughtful design and premium materials.",
+    "longDescription": "Crafted from Rubber, this Cable Floor Cover Strip offers 6ft strip in a 72\" x 3\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Rubber",
+      "capacity": "6ft strip",
+      "dimensions": "72\" x 3\"",
+      "weight": "1 lb"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-086-1.webp",
+      "/images/products/VV-086-2.webp",
+      "/images/products/VV-086-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-086",
+    "rating": 4.8,
+    "reviewCount": 180,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-087",
+    "sku": "VV-LR-087",
+    "name": "Vinyl Record Coaster Set",
+    "category": "listening-room",
+    "subcategory": "organization",
+    "price": 18.99,
+    "comparePrice": 25.99,
+    "description": "The Vinyl Record Coaster Set elevates your listening space with thoughtful design and premium materials.",
+    "longDescription": "Crafted from MDF + Cork Base, this Vinyl Record Coaster Set offers 6 coasters in a 4\" diameter each form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "MDF + Cork Base",
+      "capacity": "6 coasters",
+      "dimensions": "4\" diameter each",
+      "weight": "0.8 lbs"
+    },
+    "variants": [
+      {
+        "name": "Design",
+        "options": [
+          "Classic",
+          "Retro",
+          "Jazz"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-087-1.webp",
+      "/images/products/VV-087-2.webp",
+      "/images/products/VV-087-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-087",
+    "rating": 4.5,
+    "reviewCount": 56,
+    "badge": "best",
+    "inStock": true
+  },
+  {
+    "id": "VV-088",
+    "sku": "VV-LR-088",
+    "name": "Display Spot Light for Albums",
+    "category": "listening-room",
+    "subcategory": "lighting",
+    "price": 39.99,
+    "comparePrice": 49.99,
+    "description": "The Display Spot Light for Albums elevates your listening space with thoughtful design and premium materials.",
+    "longDescription": "Crafted from Aluminum + LED, this Display Spot Light for Albums offers Adjustable spotlight in a 4\" x 3\" x 6\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Aluminum + LED",
+      "capacity": "Adjustable spotlight",
+      "dimensions": "4\" x 3\" x 6\"",
+      "weight": "1 lb"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-088-1.webp",
+      "/images/products/VV-088-2.webp",
+      "/images/products/VV-088-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-088",
+    "rating": 4.8,
+    "reviewCount": 358,
+    "badge": "new",
+    "inStock": false
+  },
+  {
+    "id": "VV-089",
+    "sku": "VV-LR-089",
+    "name": "Media Storage Tower",
+    "category": "listening-room",
+    "subcategory": "furniture",
+    "price": 129.99,
+    "comparePrice": 169.99,
+    "description": "The Media Storage Tower elevates your listening space with thoughtful design and premium materials.",
+    "longDescription": "Crafted from MDF + Veneer, this Media Storage Tower offers 120 records in a 16\" x 12\" x 40\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "MDF + Veneer",
+      "capacity": "120 records",
+      "dimensions": "16\" x 12\" x 40\"",
+      "weight": "22 lbs"
+    },
+    "variants": [
+      {
+        "name": "Color",
+        "options": [
+          "Walnut",
+          "Black",
+          "Espresso"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-089-1.webp",
+      "/images/products/VV-089-2.webp",
+      "/images/products/VV-089-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-089",
+    "rating": 5.0,
+    "reviewCount": 186,
+    "badge": null,
+    "inStock": true
+  },
+  {
+    "id": "VV-090",
+    "sku": "VV-LR-090",
+    "name": "Acoustic Wall Panel Set (4-Pack)",
+    "category": "listening-room",
+    "subcategory": "organization",
+    "price": 89.99,
+    "comparePrice": 119.99,
+    "description": "The Acoustic Wall Panel Set (4-Pack) elevates your listening space with thoughtful design and premium materials.",
+    "longDescription": "Crafted from Polyester Felt, this Acoustic Wall Panel Set (4-Pack) offers 4 panels in a 12\" x 12\" each form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Polyester Felt",
+      "capacity": "4 panels",
+      "dimensions": "12\" x 12\" each",
+      "weight": "3 lbs"
+    },
+    "variants": [
+      {
+        "name": "Color",
+        "options": [
+          "Grey",
+          "Beige",
+          "Black",
+          "Terracotta"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-090-1.webp",
+      "/images/products/VV-090-2.webp",
+      "/images/products/VV-090-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-090",
+    "rating": 4.9,
+    "reviewCount": 406,
+    "badge": "sale",
+    "inStock": true
+  },
+  {
+    "id": "VV-091",
+    "sku": "VV-GF-091",
+    "name": "Vinyl Lover Gift Set",
+    "category": "gifts",
+    "subcategory": "gift-sets",
+    "price": 69.99,
+    "comparePrice": 99.99,
+    "description": "The Vinyl Lover Gift Set the perfect gift for any vinyl collector, beautifully packaged and curated.",
+    "longDescription": "Crafted from Gift Boxed Set, this Vinyl Lover Gift Set offers Brush + Cloth + Stylus Care in a 10\" x 8\" x 4\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Gift Boxed Set",
+      "capacity": "Brush + Cloth + Stylus Care",
+      "dimensions": "10\" x 8\" x 4\"",
+      "weight": "2 lbs"
+    },
+    "variants": [
+      {
+        "name": "Box Color",
+        "options": [
+          "Black",
+          "Kraft",
+          "Gold"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-091-1.webp",
+      "/images/products/VV-091-2.webp",
+      "/images/products/VV-091-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-091",
+    "rating": 4.5,
+    "reviewCount": 214,
+    "badge": "best",
+    "inStock": true
+  },
+  {
+    "id": "VV-092",
+    "sku": "VV-GF-092",
+    "name": "Record Collector Gift Box",
+    "category": "gifts",
+    "subcategory": "gift-sets",
+    "price": 89.99,
+    "comparePrice": 119.99,
+    "description": "The Record Collector Gift Box the perfect gift for any vinyl collector, beautifully packaged and curated.",
+    "longDescription": "Crafted from Premium Gift Box, this Record Collector Gift Box offers Storage + Cleaning + Display in a 14\" x 10\" x 6\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Premium Gift Box",
+      "capacity": "Storage + Cleaning + Display",
+      "dimensions": "14\" x 10\" x 6\"",
+      "weight": "4 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-092-1.webp",
+      "/images/products/VV-092-2.webp",
+      "/images/products/VV-092-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-092",
+    "rating": 4.6,
+    "reviewCount": 116,
+    "badge": "sale",
+    "inStock": true
+  },
+  {
+    "id": "VV-093",
+    "sku": "VV-GF-093",
+    "name": "Starter Collector Gift Kit",
+    "category": "gifts",
+    "subcategory": "gift-sets",
+    "price": 49.99,
+    "comparePrice": 69.99,
+    "description": "The Starter Collector Gift Kit the perfect gift for any vinyl collector, beautifully packaged and curated.",
+    "longDescription": "Crafted from Gift Boxed, this Starter Collector Gift Kit offers Brush + Dividers + Frame in a 12\" x 10\" x 4\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Gift Boxed",
+      "capacity": "Brush + Dividers + Frame",
+      "dimensions": "12\" x 10\" x 4\"",
+      "weight": "2.5 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-093-1.webp",
+      "/images/products/VV-093-2.webp",
+      "/images/products/VV-093-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-093",
+    "rating": 4.6,
+    "reviewCount": 283,
+    "badge": "new",
+    "inStock": true
+  },
+  {
+    "id": "VV-094",
+    "sku": "VV-GF-094",
+    "name": "Audiophile Premium Gift Bundle",
+    "category": "gifts",
+    "subcategory": "gift-sets",
+    "price": 129.99,
+    "comparePrice": 159.99,
+    "description": "The Audiophile Premium Gift Bundle the perfect gift for any vinyl collector, beautifully packaged and curated.",
+    "longDescription": "Crafted from Premium Collection, this Audiophile Premium Gift Bundle offers Full accessory kit in a 16\" x 12\" x 8\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Premium Collection",
+      "capacity": "Full accessory kit",
+      "dimensions": "16\" x 12\" x 8\"",
+      "weight": "6 lbs"
+    },
+    "variants": [
+      {
+        "name": "Tier",
+        "options": [
+          "Standard",
+          "Premium",
+          "Deluxe"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/VV-094-1.webp",
+      "/images/products/VV-094-2.webp",
+      "/images/products/VV-094-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-094",
+    "rating": 4.6,
+    "reviewCount": 82,
+    "badge": "best",
+    "inStock": true
+  },
+  {
+    "id": "VV-095",
+    "sku": "VV-GF-095",
+    "name": "Holiday Vinyl Accessory Gift Pack",
+    "category": "gifts",
+    "subcategory": "gift-sets",
+    "price": 59.99,
+    "comparePrice": 79.99,
+    "description": "The Holiday Vinyl Accessory Gift Pack the perfect gift for any vinyl collector, beautifully packaged and curated.",
+    "longDescription": "Crafted from Festive Gift Box, this Holiday Vinyl Accessory Gift Pack offers Cleaning kit + Stand in a 12\" x 10\" x 5\" form factor. Every detail meets the demands of serious vinyl collectors.",
+    "specs": {
+      "material": "Festive Gift Box",
+      "capacity": "Cleaning kit + Stand",
+      "dimensions": "12\" x 10\" x 5\"",
+      "weight": "3 lbs"
+    },
+    "variants": [],
+    "images": [
+      "/images/products/VV-095-1.webp",
+      "/images/products/VV-095-2.webp",
+      "/images/products/VV-095-3.webp"
+    ],
+    "sourceUrl": "https://vinylvault.com/product/VV-095",
+    "rating": 5.0,
+    "reviewCount": 34,
+    "badge": null,
+    "inStock": true
+  }
+]
