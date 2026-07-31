@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /account/
+Disallow: /login/
+Disallow: /register/
+Disallow: /forgot-password/
+Disallow: /order-confirmation/
+Disallow: /data/
+
+Sitemap: https://vinylvault.com/sitemap.xml

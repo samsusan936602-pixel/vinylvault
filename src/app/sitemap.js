@@ -6,6 +6,8 @@ import {
   POLICY_PAGES,
 } from '@/lib/constants';
 
+export const dynamic = 'force-static';
+
 const url = (path) => `${COMPANY.website}${path}`;
 
 export default function sitemap() {

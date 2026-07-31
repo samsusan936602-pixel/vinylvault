@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">VinylVault</title><desc id="desc">Premium accessories for vinyl collectors</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1A1410"/><stop offset="1" stop-color="#4A2C1A"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="url(#bg)"/><circle cx="900" cy="315" r="230" fill="#0C0907" stroke="#C9A961" stroke-width="10"/><circle cx="900" cy="315" r="54" fill="#C9A961"/><circle cx="900" cy="315" r="12" fill="#1A1410"/>
+  <path d="M760 315h280M900 175v280" stroke="#2B1810" stroke-width="3" opacity=".8"/><text x="100" y="270" fill="#FAF3E7" font-family="Georgia,serif" font-size="78" font-weight="700">Vinyl<tspan fill="#C9A961">Vault</tspan></text><text x="104" y="335" fill="#F5E6D3" font-family="Arial,sans-serif" font-size="28" letter-spacing="3">PREMIUM VINYL ACCESSORIES</text><text x="104" y="440" fill="#C9A961" font-family="Arial,sans-serif" font-size="24">Preserve The Sound. Protect The Collection.</text>
+</svg>
